@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    
+}
+body *{
+    font-family: "content";
+}
+.App{
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+.homebar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.homebar .logo{
+    font-size: 24px;
+    font-family: "logo";
+    color: #333;
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    
+    padding: 20px;
+}
+.homecenter{
+    user-select:text;
+}

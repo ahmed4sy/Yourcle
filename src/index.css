@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'content';
+  src: url('./assets/fonts/content.otf') format('truetype');
+}
+
+@font-face {
+  font-family: 'logo';
+  src: url('./assets/fonts/logo.ttf') format('truetype');
+}
